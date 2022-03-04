@@ -1,4 +1,4 @@
-# Customzing Mozilla Hubs
+# Custom Hubs Components
 
 This article walks through how to create a custom "component" in Mozilla Hubs. This article does not pretend to follow best practices, it's one way/hack on how to get things to work, not how it should work. 
 
