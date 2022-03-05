@@ -8,3 +8,6 @@ https://valenciajames.com/volumetric-performance/
 
 https://www.glowbox.io/work/volumetric-performance/
 
+# Contents
+
+See Table of Contents to the right for article on how to apply vpt-stream to a different repository. 
