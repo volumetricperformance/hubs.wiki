@@ -1,5 +1,3 @@
-# Custom Hubs Components
-
 This article walks through how we created a custom "component" in Mozilla Hubs. This article does not pretend to follow best practices, it's one way/hack on how we get things to work in November 2020.
 
 Since then Mozilla has released documentation on how to create a Custom Component, this was released after we made made our modificatios in December 2020
