@@ -70,7 +70,7 @@ To add vpt-stream to Spoke we need to:
   - copy in contents from 
   https://github.com/volumetricperformance/Spoke/blob/hubs-cloud/src/editor/nodes/VPTStreamNode.js
 
-- create ```src/editor/ui/properties/VPTStreamNodeEditor.js```
+- create ```src/ui/properties/VPTStreamNodeEditor.js```
   - copy in conteents from 
   https://github.com/volumetricperformance/Spoke/blob/hubs-cloud/src/ui/properties/VPTStreamNodeEditor.js
 
