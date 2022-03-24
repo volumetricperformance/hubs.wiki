@@ -90,6 +90,12 @@ To add vpt-stream to Spoke we need to:
   editor.registerNode(VPTStreamNode, VPTStreamStreamNodeEditor);
   ```
 
+- edit `src/app.js`
+  - insert the following at the top
+  ```
+  global.THREE = require("three");
+  ```
+
 If we were to publish at this point our export would throw an error. This is because our "wrapper" node instantiate a new Threejs Object3d. This is so you can preview the content inside Spoke. These "runtime" created elements don't need to be serialized as Hubs Cloud will created them based on the Node properties set on the Node. To work around this we added the concept of "NotForExport" nodes in Spoke that won't be written to the scene. 
 
 - edit ```src/editor/utils/cloneObject3D.js```
